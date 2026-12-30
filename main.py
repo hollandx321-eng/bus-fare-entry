@@ -1,7 +1,7 @@
 """Bus entry: one-sentence excuse, written to /output/entry.txt."""
 import os
 
-SENTENCE = "For $1.75 you rode me two stops, rang my bell nine times, and demanded I wait while you bought coffee, so I left you chasing me past Rudi's wedding: fare."
+SENTENCE = "For $1.75 you made me wait six minutes for your coffee, rang my bell nine times, and still expected another wait at your stop, so I chose my forty passengers and drove past: schedule."
 
 def main():
     assert 1 <= len(SENTENCE) <= 280
